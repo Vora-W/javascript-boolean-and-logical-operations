@@ -9,4 +9,12 @@ let isPlatinum;
 
 let hasPromotion;
 
+lastMonthPaidMoreThan4000 = 4001;
+isWeekday = "Friday";
+hasBoughtProductFromITCategory = false;
+hasAttendedDiscountEvent = true;
+isPlatinum = false;
+
+hasPromotion = (lastMonthPaidMoreThan4000 > 4000 && (isWeekday != "Saturday" && isWeekday != "Sunday") && hasBoughtProductFromITCategory == false && hasAttendedDiscountEvent == false) || isPlatinum == true
+
 console.log(hasPromotion);
